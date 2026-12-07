@@ -26,7 +26,7 @@ and published edition since 0.9.0; the old GDI line ends at 0.7.5.
 
 ## Demonstration
 
-![Environment variables and hosts editor](https://github.com/user-attachments/assets/9e7abf03-6e1a-4565-9149-4fee0ef6add6)
+![Environment variables and hosts editor](https://github.com/user-attachments/assets/a83cd14f-8b91-48d6-91ad-c7fd86582933)
 
 ![Environment variables and hosts editor](https://github.com/user-attachments/assets/5db87586-3b1a-45a3-8a5c-77fc3950ece2)
 

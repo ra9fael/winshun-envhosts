@@ -23,7 +23,7 @@
 
 ## 演示
 
-![环境变量与 hosts 编辑窗口](https://github.com/user-attachments/assets/9e7abf03-6e1a-4565-9149-4fee0ef6add6)
+![环境变量与 hosts 编辑窗口](https://github.com/user-attachments/assets/a83cd14f-8b91-48d6-91ad-c7fd86582933)
 
 ![环境变量与 hosts 编辑窗口](https://github.com/user-attachments/assets/5db87586-3b1a-45a3-8a5c-77fc3950ece2)
 
